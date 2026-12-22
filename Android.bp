@@ -16,18 +16,7 @@
  */
 
 package {
-    default_applicable_licenses: ["hardware_health_license"],
-}
-
-license {
-    name: "hardware_health_license",
-    visibility: [":__subpackages__"],
-    license_kinds: [
-        "SPDX-license-identifier-Apache-2.0",
-    ],
-    license_text: [
-        "LICENSE",
-    ],
+    default_applicable_licenses: ["Android-Apache-2.0"],
 }
 
 cc_defaults {
